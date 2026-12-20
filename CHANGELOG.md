@@ -1,0 +1,47 @@
+# Changelog Android 17: POCO X7 Pro / Redmi Turbo 4 (rodin)
+
+## ROM source
+
+- Launcher3: added LMOFreeform shortcut in recents task menu
+- Launcher3: added Clear all action to overview
+- Launcher3: added floating Material 3 Expressive All Apps search bar
+- Added LMOFreeform floating windows and Sidebar
+- LMOFreeform: gesture pill controls, resize-to-pin, header animations, rounded corners, secure content, max refresh rate, and landscape tuning
+- Sidebar: swipe/tap gestures, per-app auto-enable, predicted apps toggle, width slider, GameSpace auto-hide, and secondary-user disable
+- Sidebar: Material 3 Expressive customization UI and Settings > Apps dashboard integration
+- Settings: Material 3 Expressive Android version screen with hardware specs
+- Settings: floating bottom pill search bar
+- Settings: refresh rate selector with VRR toggle
+- Settings: Play Integrity spoofing menu with PIF picker and keybox management under System
+- Settings: fixed legacy UDFPS enrollment button overlap
+- Settings/SystemUI: added Hide QS on secure lockscreen toggle
+- Settings/Frameworks: added three-finger swipe screenshot
+- Full Play Integrity spoofing with appcompat overrides and init/SELinux support
+- Added TrickyStore keybox providers and EC/ECDSA provider
+- PIF: parallel fingerprint fetching
+- SystemUI: restyled network traffic monitor as number over unit
+- SystemUI: added Data Switch QS tile
+- Frameworks: fixed freeform/window handling, rotation resolver crash, implicit split permissions, and AppZygote cleanup
+- Camera: restored prebuilt camera compatibility with legacy StreamConfigurationMap constructor and SurfaceListener reverts
+- Frameworks: restored UI blurs in thermal states
+- Build: whitelisted LMOFreeform and camera2 boot jars; treated vendor/private as release keys
+- Build: added conditional ro.product.first_api_level spoofing to 32
+- Bionic: added Scudo large-allocation slack property support
+- hardware/mediatek: imported VINTF compatibility matrices and fixed MSSI Wi-Fi shipping API overlays
+
+## Device side
+
+### Features
+
+- Kernel: updated OSS kernel modules and prebuilt drivers (touch, Wi-Fi, Mali GPU, battery/charging)
+- Kernel: refactored prebuilt module layout for system, vendor, vendor ramdisk, and recovery
+- Offline charging: fixed charger sepolicy and switched to backlight-drm LED trigger
+- Added Kernel Manager in Settings > System with Material 3 Expressive UI, per-cluster CPU frequency/governor controls, and GPU stats
+- Kernel Manager: apply on boot, reset to defaults, config file with sysfs fallback, and saved CPU range restore
+- MIUI Camera: updated to Leica Camera 6.7 standalone
+- Xiaomi Parts: added Special features dashboard for GameBar, High Touch Polling Rate, Core Control, and Clear speaker
+- Core Control: manual CPU core toggling with at least two little cores online
+- Clear speaker: 30-second cleanup audio with audio HAL signal
+- Default device name follows HyperOS SKU
+- Disabled pocket mode
+- Tuned proximity wake and tap-to-wake latency
