@@ -16,6 +16,8 @@
 - Settings: fixed legacy UDFPS enrollment button overlap
 - Settings/SystemUI: added Hide QS on secure lockscreen toggle
 - Settings/Frameworks: added three-finger swipe screenshot
+- Settings/Frameworks/AV: added Multi audio focus toggle and per-app volume control (Settings > Sound & vibration > Audio)
+- Settings/SystemUI/Frameworks: added Now Playing (Settings > Sound & vibration > Audio) with lock screen recognition, history, and PixelNowPlaying app
 - Full Play Integrity spoofing with appcompat overrides and init/SELinux support
 - Added TrickyStore keybox providers and EC/ECDSA provider
 - PIF: parallel fingerprint fetching
