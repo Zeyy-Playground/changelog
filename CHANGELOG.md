@@ -23,6 +23,7 @@
 - PIF: parallel fingerprint fetching
 - SystemUI: restyled network traffic monitor as number over unit
 - SystemUI: added Data Switch QS tile
+- Settings/SystemUI: added Quick Settings data usage with separate Wi-Fi and mobile data usage and a configurable 1 day, 2 days, or 1 month reset cycle (Settings > System > Quick settings)
 - Frameworks: fixed freeform/window handling, rotation resolver crash, implicit split permissions, and AppZygote cleanup
 - Camera: restored prebuilt camera compatibility with legacy StreamConfigurationMap constructor and SurfaceListener reverts
 - Frameworks: restored UI blurs in thermal states
