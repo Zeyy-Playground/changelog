@@ -1,6 +1,27 @@
 # Changelog Android 17: POCO X7 Pro / Redmi Turbo 4 (rodin)
 
-## ROM source
+## 23/12/2026
+
+### ROM source
+
+- Settings/Frameworks: added Ignore window secure flags toggle for screenshots and screen recording (Settings > Security & privacy > More security & privacy)
+- SettingsIntelligence: moved search bar to bottom and made it follow the IME
+- SystemUI: fixed Quick Settings data usage tile settings compile
+- Frameworks: optimized WMS property and settings reads with observer and caching
+- Build: tracked SettingsIntelligence under Zeyy-Playground
+- Settings/Frameworks/AV: added Multi audio focus toggle and per-app volume control (Settings > Sound & vibration > Audio)
+- Settings/SystemUI/Frameworks: added Now Playing (Settings > Sound & vibration > Audio) with lock screen recognition, history, and PixelNowPlaying app
+- Settings/SystemUI: added Quick Settings data usage with separate Wi-Fi and mobile data usage and a configurable 1 day, 2 days, or 1 month reset cycle (Settings > System > Quick settings)
+
+### Device side
+
+- KernelManager: Card sliders and compact header
+- KernelManager: Match GameBar expressive styling
+- KernelManager: Restore saved CPU range on reopen
+
+## 20/12/2026
+
+### ROM source
 
 - Launcher3: added LMOFreeform shortcut in recents task menu
 - Launcher3: added Clear all action to overview
@@ -16,14 +37,11 @@
 - Settings: fixed legacy UDFPS enrollment button overlap
 - Settings/SystemUI: added Hide QS on secure lockscreen toggle
 - Settings/Frameworks: added three-finger swipe screenshot
-- Settings/Frameworks/AV: added Multi audio focus toggle and per-app volume control (Settings > Sound & vibration > Audio)
-- Settings/SystemUI/Frameworks: added Now Playing (Settings > Sound & vibration > Audio) with lock screen recognition, history, and PixelNowPlaying app
 - Full Play Integrity spoofing with appcompat overrides and init/SELinux support
 - Added TrickyStore keybox providers and EC/ECDSA provider
 - PIF: parallel fingerprint fetching
 - SystemUI: restyled network traffic monitor as number over unit
 - SystemUI: added Data Switch QS tile
-- Settings/SystemUI: added Quick Settings data usage with separate Wi-Fi and mobile data usage and a configurable 1 day, 2 days, or 1 month reset cycle (Settings > System > Quick settings)
 - Frameworks: fixed freeform/window handling, rotation resolver crash, implicit split permissions, and AppZygote cleanup
 - Camera: restored prebuilt camera compatibility with legacy StreamConfigurationMap constructor and SurfaceListener reverts
 - Frameworks: restored UI blurs in thermal states
@@ -32,9 +50,7 @@
 - Bionic: added Scudo large-allocation slack property support
 - hardware/mediatek: imported VINTF compatibility matrices and fixed MSSI Wi-Fi shipping API overlays
 
-## Device side
-
-### Features
+### Device side
 
 - Kernel: updated OSS kernel modules and prebuilt drivers (touch, Wi-Fi, Mali GPU, battery/charging)
 - Kernel: refactored prebuilt module layout for system, vendor, vendor ramdisk, and recovery
