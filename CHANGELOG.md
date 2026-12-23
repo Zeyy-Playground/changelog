@@ -4,6 +4,7 @@
 
 ### ROM source
 
+- Settings/Frameworks/SettingsLib: added Game Space support with Lineage branding, framework integration, and Settings entry (Settings > Apps)
 - Settings/Frameworks: added Ignore window secure flags toggle for screenshots and screen recording (Settings > Security & privacy > More security & privacy)
 - SettingsIntelligence: moved search bar to bottom and made it follow the IME
 - SystemUI: fixed Quick Settings data usage tile settings compile
