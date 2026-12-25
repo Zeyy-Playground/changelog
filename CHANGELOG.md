@@ -1,6 +1,6 @@
 # Changelog Android 17: POCO X7 Pro / Redmi Turbo 4 (rodin)
 
-## 23/12/2026
+## 25/12/2026
 
 ### ROM source
 
