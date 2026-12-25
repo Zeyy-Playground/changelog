@@ -4,6 +4,15 @@
 
 ### ROM source
 
+- GameSpace: Material 3 Expressive redesign with coverflow library, mini media player, compact paged quick tiles, reorderable system toggles, sidebar button, and card-based Quick Start Apps picker
+- GameSpace: migrated screen recording to ScreenRecordingService, fixed callback lifecycles, and kept the record button hidden in the collapsed game bar
+- Settings: Game Space entry now opens the GameSpace library activity
+- Launcher3/Settings/Frameworks: added At a Glance to the first home screen with OmniJaws weather, plus Weather settings entry and icon
+- Frameworks: imported OmniJawsClient
+- Frameworks/SystemUI: reworked lock gesture with double swipe and auto-relock, and fixed lock gesture for secondary users
+- SystemUI: fixed crashes from dead screen recording service callbacks
+- Sidebar: allowed system apps to open the sidebar from the GameSpace game bar
+- Build: tracked GameSpace and OmniJaws under Zeyy-Playground, built both packages, and replaced the default wallpaper
 - Settings/Frameworks/SettingsLib: added Game Space support with Lineage branding, framework integration, and Settings entry (Settings > Apps)
 - Settings/Frameworks: added Ignore window secure flags toggle for screenshots and screen recording (Settings > Security & privacy > More security & privacy)
 - SettingsIntelligence: moved search bar to bottom and made it follow the IME
